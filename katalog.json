@@ -1,7 +1,7 @@
 {
  "format": "sb-craft-library-catalog",
  "version": 1,
- "updated": "2026-11-21",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": "hranipex_2025_sk",
@@ -1912,16 +1912,16 @@
     "pt": "Dobradiças Démos STRONG – cap. 01, p. 01.8–01.18",
     "pt_pt": "Dobradiças Démos STRONG – cap. 01, p. 01.8–01.18"
    },
-   "version": "1.0",
+   "version": "1.1",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 286317160,
-   "sha256": "ac28ac4b05fb2897c1126374ab439de05a6c3bfb3e79f062e77102422f6b40d4",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_01_zavesy-1.0/demos_strong_01_zavesy-1.0.zip"
+   "size": 29050660,
+   "sha256": "9a2e1f59fdcb0a7b1ac1fc6912a4946ff348b02bbd91cdb50fd6c7019858962a",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_01_zavesy-1.1/demos_strong_01_zavesy-1.1.zip"
   },
   {
    "id": "demos_strong_02_vyklopne",
@@ -1940,16 +1940,16 @@
     "pt": "Mecanismos basculantes e elevatórios Démos STRONG – cap. 02, p. 02.7–02.8",
     "pt_pt": "Mecanismos basculantes e elevatórios Démos STRONG – cap. 02, p. 02.7–02.8"
    },
-   "version": "1.0",
+   "version": "1.1",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 35848557,
-   "sha256": "a500df581a33ce348c267012c90d05a4365cbf87bc9f2864617de99e5bb6cade",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_02_vyklopne-1.0/demos_strong_02_vyklopne-1.0.zip"
+   "size": 2905509,
+   "sha256": "054474895980d325fd77d23f874ca78a62aa8c1338f5edf29edfa825f2ba5b1d",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_02_vyklopne-1.1/demos_strong_02_vyklopne-1.1.zip"
   },
   {
    "id": "demos_strong_03_zasuvky_vysuvy",
@@ -1968,16 +1968,16 @@
     "pt": "Sistemas de gavetas e corrediças Démos STRONG – cap. 03, p. 03.6–03.41",
     "pt_pt": "Sistemas de gavetas e corrediças Démos STRONG – cap. 03, p. 03.6–03.41"
    },
-   "version": "1.2",
+   "version": "1.3",
    "languages": [],
-   "date": "2026-11-15",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 1356859834,
-   "sha256": "d32e48694121562952cecbd7086e17825e02c48a7243977b80744662e9efd55c",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_03_zasuvky_vysuvy-1.2/demos_strong_03_zasuvky_vysuvy-1.2.zip"
+   "size": 762469800,
+   "sha256": "63be9d19b120e192298da785d55f8acfc319a531f9b6bfe7f3ba7061e7c0cd5c",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_03_zasuvky_vysuvy-1.3/demos_strong_03_zasuvky_vysuvy-1.3.zip"
   },
   {
    "id": "demos_strong_05_drotene",
@@ -1996,16 +1996,16 @@
     "pt": "Programas de arame Démos STRONG – cap. 05, p. 05.6–05.72",
     "pt_pt": "Programas de arame Démos STRONG – cap. 05, p. 05.6–05.72"
    },
-   "version": "1.1",
+   "version": "1.2",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 379288251,
-   "sha256": "61d4ec9badb907eae95c6c81f2677bde80c3fa34265efe2262702e6ebb11e30a",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_05_drotene-1.1/demos_strong_05_drotene-1.1.zip"
+   "size": 44658675,
+   "sha256": "88814cb5a5486dde60e78cfe751aff8757d162b22523875613c56835aebbc1b5",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_05_drotene-1.2/demos_strong_05_drotene-1.2.zip"
   },
   {
    "id": "demos_strong_06_osvetlenie",
@@ -2024,16 +2024,16 @@
     "pt": "Iluminação e eletrificação Démos STRONG – cap. 06, p. 06.10–06.68",
     "pt_pt": "Iluminação e eletrificação Démos STRONG – cap. 06, p. 06.10–06.68"
    },
-   "version": "1.0",
+   "version": "1.1",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 15136196,
-   "sha256": "fa74c8499e75374dd63b42e643ff1e813c652a911db587eae8924701f1026d88",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_06_osvetlenie-1.0/demos_strong_06_osvetlenie-1.0.zip"
+   "size": 6367295,
+   "sha256": "c2c7011389687f6aec6ad1a816003e16febe48ec25ef87f6b79599935d676f76",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_06_osvetlenie-1.1/demos_strong_06_osvetlenie-1.1.zip"
   },
   {
    "id": "demos_strong_07_posuvne_dvere",
@@ -2052,16 +2052,16 @@
     "pt": "Portas de correr e dobráveis Démos STRONG – cap. 07, p. 07.15–07.122",
     "pt_pt": "Portas de correr e articuladas Démos STRONG – cap. 07, p. 07.15–07.122"
    },
-   "version": "1.0",
+   "version": "1.1",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 155962316,
-   "sha256": "bea4f609cc2549633e531352cbdf37c2f5c456063b6631b056d5eeec67961aab",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_07_posuvne_dvere-1.0/demos_strong_07_posuvne_dvere-1.0.zip"
+   "size": 120691406,
+   "sha256": "f88e9ea802872fd90d7edd4c21695930b398da220adc9fe67079e6546be4a7e3",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_07_posuvne_dvere-1.1/demos_strong_07_posuvne_dvere-1.1.zip"
   },
   {
    "id": "demos_strong_08_nohy",
@@ -2080,16 +2080,16 @@
     "pt": "Pés e apoios Démos STRONG – cap. 08, p. 08.5–08.39",
     "pt_pt": "Pés e apoios Démos STRONG – cap. 08, p. 08.5–08.39"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-11-15",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 19635204,
-   "sha256": "49cf51da3d566a4f44574b05deb6159c4e86b707ab06fbb141f9501261b20c88",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_08_nohy-1.4/demos_strong_08_nohy-1.4.zip"
+   "size": 6495438,
+   "sha256": "9c415bed8861e88b9d775e5879404f453f92c878a7eb2eb6b36c02c0a7c4bc7b",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_08_nohy-1.5/demos_strong_08_nohy-1.5.zip"
   },
   {
    "id": "demos_strong_09_nohy_zamky",
@@ -2108,16 +2108,16 @@
     "pt": "Pés e apoios Démos STRONG · Fechaduras Démos STRONG – cap. 09, p. 09.5–09.35",
     "pt_pt": "Pés e apoios Démos STRONG · Fechaduras Démos STRONG – cap. 09, p. 09.5–09.35"
    },
-   "version": "1.1",
+   "version": "1.2",
    "languages": [],
-   "date": "2026-11-15",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 200712204,
-   "sha256": "26230bc8df0c545807bec81630ed63da763cf5f728693d46e6501cf0b2812c22",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_09_nohy_zamky-1.1/demos_strong_09_nohy_zamky-1.1.zip"
+   "size": 29147833,
+   "sha256": "22f30cb9c441bb24909cbb7dcfa86148f699af572f339fabd2348db17bb57bf5",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_09_nohy_zamky-1.2/demos_strong_09_nohy_zamky-1.2.zip"
   },
   {
    "id": "demos_strong_12_drezy",
@@ -2136,16 +2136,16 @@
     "pt": "Pias Démos STRONG – cap. 12, p. 12.5–12.15",
     "pt_pt": "Lava-loiças Démos STRONG – cap. 12, p. 12.5–12.15"
    },
-   "version": "1.0",
+   "version": "1.1",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 199943351,
-   "sha256": "312e631686e008cce3f24795a8547e162fc7db9eef57b34ceeac3460fa86cf00",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_12_drezy-1.0/demos_strong_12_drezy-1.0.zip"
+   "size": 65256492,
+   "sha256": "60eac22ac380fadb9f259fb2c111ae84d984ff3998c75d371fb1ed0a7ee0bdc2",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_12_drezy-1.1/demos_strong_12_drezy-1.1.zip"
   },
   {
    "id": "demos_strong_13_ine",
@@ -2192,16 +2192,16 @@
     "pt": "Puxadores, perfis de puxador e cabides Démos TULIP – cap. 11",
     "pt_pt": "Puxadores, perfis de puxador e cabides Démos TULIP – cap. 11"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-11-15",
+   "date": "2026-11-30",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 686, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.72",
-   "size": 398761898,
-   "sha256": "2ecb40bc7bea3649ed1d63da3557da9ea225bbc4a77dd2dcfeb3b48c1e0d9252",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_tulip_11_uchytky-1.4/demos_tulip_11_uchytky-1.4.zip"
+   "size": 269105972,
+   "sha256": "d2cdf7db022e87cef89e131841c96ef95df73322c2a81f473a4e8e7b42870db3",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_tulip_11_uchytky-1.5/demos_tulip_11_uchytky-1.5.zip"
   },
   {
    "id": "demos_2026_sk",
