@@ -908,16 +908,16 @@
     "es": "Bisagras Hranipex Riex NC40, NC20, NS40, NS20, NS10, NS30",
     "pt": "Dobradiças Hranipex Riex NC40, NC20, NS40, NS20, NS10, NS30"
    },
-   "version": "1.6",
+   "version": "1.7",
    "languages": [],
-   "date": "2026-12-02",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS 7.11.2026",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.60",
-   "size": 71125625,
-   "sha256": "3f3ba4d822836b3d07cd008045ee0d27cd33e4615c708ad06887a666ce028bdb",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riex_hinges-1.6/hranipex_riex_hinges-1.6.zip"
+   "size": 71125663,
+   "sha256": "547241d761e6020c7678fc3a8c94e8a46e39e80ef0b3156b9b3c4a7c10c50e97",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riex_hinges-1.7/hranipex_riex_hinges-1.7.zip"
   },
   {
    "id": "hranipex_riextouch_handles",
@@ -935,16 +935,16 @@
     "es": "Tiradores, pomos, colgadores y gola Hranipex RiexTouch",
     "pt": "Puxadores, botões, cabides e gola Hranipex RiexTouch"
    },
-   "version": "1.9",
+   "version": "1.10",
    "languages": [],
-   "date": "2026-11-21",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS 7.11.2026",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.60",
-   "size": 57155245,
-   "sha256": "73d14867e0fbb6555d144301ada2c06ac112628ab43ab7f2227a8cf770c53a0c",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riextouch_handles-1.9/hranipex_riextouch_handles-1.9.zip"
+   "size": 57155288,
+   "sha256": "65bf9286bb6530e6c50e1491abaf0f1a12a59a6664a9d2062500208495c0f725",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riextouch_handles-1.10/hranipex_riextouch_handles-1.10.zip"
   },
   {
    "id": "hranipex_drawer_systems",
@@ -988,6 +988,14 @@
      "size": 132504563,
      "sha256": "f93a66456e3287dd4b687eef67443dca5f9d155551c45b0197ae919905bb3fbe",
      "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_drawer_systems-1.6/hranipex_drawer_systems-1.6.zip"
+    },
+    {
+     "version": "1.7",
+     "date": "2026-12-08",
+     "min_sb_craft": "1.60",
+     "size": 132504609,
+     "sha256": "c955be4575dab98c8ba021e381b9d33c4aee7c321c1743dd3db146530b125e68",
+     "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_drawer_systems-1.7/hranipex_drawer_systems-1.7.zip"
     }
    ]
   },
@@ -1049,6 +1057,14 @@
      "size": 29877757,
      "sha256": "10271f9616b61caef30fdc4a6ae882574029dcfb92a0cfbd8fe4ad9ace4f3103",
      "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_legs_castors-1.9/hranipex_legs_castors-1.9.zip"
+    },
+    {
+     "version": "1.10",
+     "date": "2026-12-08",
+     "min_sb_craft": "1.62",
+     "size": 29877796,
+     "sha256": "4de25ce79167d6ae8a7b72cffaa8d0df71f633a79348dee9f4c978d532fe0141",
+     "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_legs_castors-1.10/hranipex_legs_castors-1.10.zip"
     }
    ]
   },
@@ -1068,16 +1084,16 @@
     "es": "Herrajes de unión y tacos Hranipex",
     "pt": "Ferragens de união e buchas Hranipex"
    },
-   "version": "1.2",
+   "version": "1.3",
    "languages": [],
-   "date": "2026-11-10",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 522",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.58",
-   "size": 30326905,
-   "sha256": "149e7720098c340f989c45c22ca0e525294dc6924fcd56d59f5df31c11454c52",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_connectors-1.2/hranipex_connectors-1.2.zip"
+   "size": 30326799,
+   "sha256": "6429a46a353a6fbecd7b0225e252152abbf070441a305bb7c6ca383ad30f9fec",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_connectors-1.3/hranipex_connectors-1.3.zip"
   },
   {
    "id": "hranipex_accessories",
@@ -1095,16 +1111,16 @@
     "es": "Accesorios para muebles Hranipex (rejillas de ventilación, sistemas correderos y otros)",
     "pt": "Acessórios para móveis Hranipex (grelhas de ventilação, sistemas de correr e outros)"
    },
-   "version": "1.3",
+   "version": "1.4",
    "languages": [],
-   "date": "2026-11-21",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 522",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.58",
-   "size": 14084344,
-   "sha256": "f911d40acdf1c38e470703f332455842a9e079b79de41815779e3b5718edd1b5",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_accessories-1.3/hranipex_accessories-1.3.zip"
+   "size": 14084380,
+   "sha256": "95d69658980c1b2b194272a5fadde15a1de81e208cb7a18e2d96e9e01896cd36",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_accessories-1.4/hranipex_accessories-1.4.zip"
   },
   {
    "id": "hranipex_wardrobe_kitchen",
@@ -1122,16 +1138,16 @@
     "es": "Accesorios de vestidor y cocina Hranipex (cubos, zapateros, colgadores)",
     "pt": "Acessórios para closet e cozinha Hranipex (lixeiras, sapateiras, cabides)"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-12-02",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 522",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.58",
-   "size": 29394039,
-   "sha256": "8d26ad95e553de721106d03b56edde93c5850f636ba70f0fa5be738ba2e29e64",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_wardrobe_kitchen-1.4/hranipex_wardrobe_kitchen-1.4.zip"
+   "size": 29394075,
+   "sha256": "7b5c257ff8957a0dbd1be1b34251d2c85b9286bb036064649d9d1acea67eedd9",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_wardrobe_kitchen-1.5/hranipex_wardrobe_kitchen-1.5.zip"
   },
   {
    "id": "hranipex_lighting",
@@ -1149,16 +1165,16 @@
     "es": "Iluminación para muebles Hranipex",
     "pt": "Iluminação para móveis Hranipex"
    },
-   "version": "1.3",
+   "version": "1.4",
    "languages": [],
-   "date": "2026-11-21",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 522",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.58",
-   "size": 1922313,
-   "sha256": "ec9a4e1e1a5eefb0e0b35a19199afd8fc9f20257f2d1a64fc18de445c5c94893",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_lighting-1.3/hranipex_lighting-1.3.zip"
+   "size": 1922351,
+   "sha256": "0fcb7c874a595f7dc5537665c0ee262e5e1e5e9d2462decbfa94a1180430da6a",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_lighting-1.4/hranipex_lighting-1.4.zip"
   },
   {
    "id": "egger_dc26_uni",
@@ -2192,16 +2208,16 @@
     "pt": "Puxadores, perfis de puxador e cabides Démos TULIP – cap. 11",
     "pt_pt": "Puxadores, perfis de puxador e cabides Démos TULIP – cap. 11"
    },
-   "version": "1.8",
+   "version": "1.9",
    "languages": [],
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "consent": true,
-   "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 686, D-HARDWARE-PACKS, D-DATA-LIBRARIES; 1.8 vŕtanie 327 + drážky/frézovanie odvodené (Modelár 7.12.2026)",
+   "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 686, D-HARDWARE-PACKS, D-DATA-LIBRARIES; 1.8 vŕtanie 327 + drážky/frézovanie odvodené (Modelár 7.12.2026); 1.9 doplnok 6 – Moku drážka v hrane, Rubico/Rubico XL 2 otvory 32 mm (FRONTA 840)",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.72",
-   "size": 281843197,
-   "sha256": "88881a1139e04b02dc1f353c510569893a61c49a94d675ea39585c0dbe3052d9",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_tulip_11_uchytky-1.8/demos_tulip_11_uchytky-1.8.zip"
+   "size": 281844313,
+   "sha256": "f5b6cd32300dcb79d0892d3fe86d3c9fea58adf185bfe1683b6c618d8dbb884b",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_tulip_11_uchytky-1.9/demos_tulip_11_uchytky-1.9.zip"
   },
   {
    "id": "demos_2026_sk",
@@ -2562,16 +2578,16 @@
     "pt": "Hranipex Riex VR30 / VR31 portas de correr",
     "pt_pt": "Hranipex Riex VR30 / VR31 portas de correr"
    },
-   "version": "1.3",
+   "version": "1.4",
    "languages": [],
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "consent": true,
    "consent_note": "Súhlas Hranipexu (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 811, 814, 816, 826.",
    "vendor_url": "https://www.hranipex.sk/",
    "min_sb_craft": "1.80",
-   "size": 3467717,
-   "sha256": "55d35036998e455f472a30fed47f404b6d4a26d3f1be5e93716a56c22c94db55",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riex_vr30_vr31-1.3/hranipex_riex_vr30_vr31-1.3.zip"
+   "size": 3467755,
+   "sha256": "37f32a128be1c001f1f5a114f70a1dca5c8a4a299036f261f9e427cdb950cbaf",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riex_vr30_vr31-1.4/hranipex_riex_vr30_vr31-1.4.zip"
   }
  ]
 }
