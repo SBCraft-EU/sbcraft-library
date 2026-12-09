@@ -908,16 +908,16 @@
     "es": "Bisagras Hranipex Riex NC40, NC20, NS40, NS20, NS10, NS30",
     "pt": "Dobradiças Hranipex Riex NC40, NC20, NS40, NS20, NS10, NS30"
    },
-   "version": "1.7",
+   "version": "1.8",
    "languages": [],
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS 7.11.2026",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.60",
-   "size": 71125663,
-   "sha256": "547241d761e6020c7678fc3a8c94e8a46e39e80ef0b3156b9b3c4a7c10c50e97",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riex_hinges-1.7/hranipex_riex_hinges-1.7.zip"
+   "size": 71126342,
+   "sha256": "a763b6741b1136e545901562a15e561f82178ffd5d9d2549daec9fb68ac81db5",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_riex_hinges-1.8/hranipex_riex_hinges-1.8.zip"
   },
   {
    "id": "hranipex_riextouch_handles",
@@ -996,6 +996,14 @@
      "size": 132504609,
      "sha256": "c955be4575dab98c8ba021e381b9d33c4aee7c321c1743dd3db146530b125e68",
      "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_drawer_systems-1.7/hranipex_drawer_systems-1.7.zip"
+    },
+    {
+     "version": "1.8",
+     "date": "2026-12-09",
+     "min_sb_craft": "1.60",
+     "size": 132671650,
+     "sha256": "562a450541b7822782e79011cae5a219324727c5eea9ac26dd611bbdf5220546",
+     "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_drawer_systems-1.8/hranipex_drawer_systems-1.8.zip"
     }
    ]
   },
@@ -1630,16 +1638,16 @@
     "es": "Sistemas de puertas correderas y plegables Hettich – TopLine, InLine, SlideLine (fitting data 3.0)",
     "pt": "Sistemas de portas de correr e dobráveis Hettich – TopLine, InLine, SlideLine (fitting data 3.0)"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "consent": true,
    "consent_note": "súhlas Hettich – fitting data 3.0 = oficiálny podklad (stránka Súhlasy); FRONTA 658, D-HETTICH-FD; 1.4 TopLine L role profilov (Modelár 7.12.2026)",
    "vendor_url": "https://www.hettich.com",
    "min_sb_craft": "1.71",
-   "size": 20897211,
-   "sha256": "005caeb5b4fa60d9c7d451d3d9c6dad6ed0fe5482331835a91802fbd04ecb1a8",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_sliding_folding_door_systems_topline_inline-1.4/hettich_fd_sliding_folding_door_systems_topline_inline-1.4.zip"
+   "size": 21660976,
+   "sha256": "9ca03b0b077b5e2041db3fc06d41e70bd716cfcc8c96965488ab48266e0047b0",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_sliding_folding_door_systems_topline_inline-1.5/hettich_fd_sliding_folding_door_systems_topline_inline-1.5.zip"
   },
   {
    "id": "hettich_fd_sliding_folding_door_systems_ostatne",
