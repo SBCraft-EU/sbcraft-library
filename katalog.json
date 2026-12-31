@@ -1126,6 +1126,14 @@
      "size": 135807648,
      "sha256": "1cf5d01acdab284a6fa5bb25f7252e2506d90f0ea02c6267b619d03c97280c80",
      "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_drawer_systems-1.14/hranipex_drawer_systems-1.14.zip"
+    },
+    {
+     "version": "1.15",
+     "date": "2026-12-31",
+     "min_sb_craft": "1.60",
+     "size": 135984354,
+     "sha256": "7fae7ee73b4473e44d03a884c8eb363bdf761491bd8556a5fc92cc67210ef5f3",
+     "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_drawer_systems-1.15/hranipex_drawer_systems-1.15.zip"
     }
    ]
   },
