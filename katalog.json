@@ -2212,16 +2212,16 @@
     "pt": "Démos STRONG outros – cap. 13, p. 13.13–13.13",
     "pt_pt": "Démos STRONG outros – cap. 13, p. 13.13–13.13"
    },
-   "version": "1.0",
+   "version": "1.1",
    "languages": [],
-   "date": "2026-11-14",
+   "date": "2026-12-31",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 1941784,
-   "sha256": "06dd72332eebaf744407308887ea28b30e4ba07f85945b4818374a629ca81c7e",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_13_ine-1.0/demos_strong_13_ine-1.0.zip"
+   "size": 1942184,
+   "sha256": "54ced8084305dccc301e326731440611538bdc66d6f1cfeabda7c47ce30d4262",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_13_ine-1.1/demos_strong_13_ine-1.1.zip"
   },
   {
    "id": "demos_tulip_11_uchytky",
