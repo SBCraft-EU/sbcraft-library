@@ -2211,16 +2211,16 @@
     "pt_pt": "Sistemas de gavetas e corrediças Démos STRONG – cap. 03, p. 03.6–03.41",
     "ru": "Démos STRONG системы ящиков и направляющие – гл. 03, стр. 03.6–03.41"
    },
-   "version": "1.6",
+   "version": "1.7",
    "languages": [],
    "date": "2026-12-31",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 763720664,
-   "sha256": "5169548e17d237ebc86248f60559bcba23714c35018c287f755acbeebbea4657",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_03_zasuvky_vysuvy-1.6/demos_strong_03_zasuvky_vysuvy-1.6.zip"
+   "size": 763720666,
+   "sha256": "14f05a59908744616642065fc43ef7cd969dccbb8ba92ad78d3845d4e079e80e",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_03_zasuvky_vysuvy-1.7/demos_strong_03_zasuvky_vysuvy-1.7.zip"
   },
   {
    "id": "demos_strong_05_drotene",
@@ -2327,16 +2327,16 @@
     "pt_pt": "Pés e apoios Démos STRONG – cap. 08, p. 08.5–08.39",
     "ru": "Démos STRONG ножки и опоры – гл. 08, стр. 08.5–08.39"
    },
-   "version": "1.7",
+   "version": "1.8",
    "languages": [],
    "date": "2026-12-31",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 6788876,
-   "sha256": "bb3a9658195ab1180571040d255da84d52b4e1b6f5763c8e35016f1547b6701c",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_08_nohy-1.7/demos_strong_08_nohy-1.7.zip"
+   "size": 6788879,
+   "sha256": "a5d39e98c5f8ed99b0e65f530da52efa966686b8c59de032a34073582df7ad90",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_08_nohy-1.8/demos_strong_08_nohy-1.8.zip"
   },
   {
    "id": "demos_strong_09_nohy_zamky",
@@ -2443,16 +2443,16 @@
     "pt_pt": "Puxadores, perfis de puxador e cabides Démos TULIP – cap. 11",
     "ru": "Démos TULIP ручки, профильные ручки и крючки – гл. 11"
    },
-   "version": "1.11",
+   "version": "1.12",
    "languages": [],
    "date": "2026-12-31",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 686, D-HARDWARE-PACKS, D-DATA-LIBRARIES; 1.8 vŕtanie 327 + drážky/frézovanie odvodené (Modelár 7.12.2026); 1.9 doplnok 6 – Moku drážka v hrane, Rubico/Rubico XL 2 otvory 32 mm (FRONTA 840)",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.72",
-   "size": 281887825,
-   "sha256": "c905e926450d218a28cdf25028ab420baee6fbeb1fbb340466fb26c524e4af60",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_tulip_11_uchytky-1.11/demos_tulip_11_uchytky-1.11.zip"
+   "size": 281887998,
+   "sha256": "d5284dbbb3c69250da23f5efce623f8a6ac7e72ca1421c83ed003c3a9fd42709",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_tulip_11_uchytky-1.12/demos_tulip_11_uchytky-1.12.zip"
   },
   {
    "id": "demos_2026_sk",
