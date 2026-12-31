@@ -1271,16 +1271,16 @@
     "pt_pt": "Acessórios para móveis Hranipex (grelhas de ventilação, sistemas de correr e outros)",
     "ru": "Мебельные аксессуары Hranipex (вентиляционные решётки, раздвижные системы и другое)"
    },
-   "version": "1.6",
+   "version": "1.7",
    "languages": [],
    "date": "2026-12-31",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 522",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.58",
-   "size": 14099557,
-   "sha256": "4a2d4c0601a192b01a8281a1207064bc4387f5cc5599b7fc722cafd9b8415c22",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_accessories-1.6/hranipex_accessories-1.6.zip"
+   "size": 14098845,
+   "sha256": "f6c8d49b038b3e3b224522c5fd99bc3d974675f37975bd51f085f4a085bb37c4",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_accessories-1.7/hranipex_accessories-1.7.zip"
   },
   {
    "id": "hranipex_wardrobe_kitchen",
