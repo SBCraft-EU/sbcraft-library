@@ -1929,16 +1929,16 @@
     "pt_pt": "Sistemas de gavetas Hettich – ArciTech (fitting data 3.0)",
     "ru": "Системы ящиков Hettich – ArciTech (fitting data 3.0)"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Hettich – fitting data 3.0 = oficiálny podklad (stránka Súhlasy); FRONTA 659, D-HETTICH-FD",
    "vendor_url": "https://www.hettich.com",
    "min_sb_craft": "1.71",
-   "size": 278027011,
-   "sha256": "a516451e99c626601ac16988d3d4229c60f719193c8c9715d12a930110510b45",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_drawer_systems_arcitech-1.4/hettich_fd_drawer_systems_arcitech-1.4.zip"
+   "size": 278244502,
+   "sha256": "e4c9762bcbf9fd63775cc517a334aae707cf434a6cc0a8ae464e84859850e6c4",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_drawer_systems_arcitech-1.5/hettich_fd_drawer_systems_arcitech-1.5.zip"
   },
   {
    "id": "hettich_fd_drawer_systems_avantech",
