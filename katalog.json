@@ -1279,16 +1279,16 @@
     "pt_pt": "Acessórios para móveis Hranipex (grelhas de ventilação, sistemas de correr e outros)",
     "ru": "Мебельные аксессуары Hranipex (вентиляционные решётки, раздвижные системы и другое)"
    },
-   "version": "1.7",
+   "version": "1.8",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Hranipex (stránka Súhlasy); D-HRANIPEX-PACKS, FRONTA 522",
    "vendor_url": "https://www.hranipex.sk",
    "min_sb_craft": "1.58",
-   "size": 14098845,
-   "sha256": "f6c8d49b038b3e3b224522c5fd99bc3d974675f37975bd51f085f4a085bb37c4",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_accessories-1.7/hranipex_accessories-1.7.zip"
+   "size": 14098840,
+   "sha256": "87e4ed5eb5303631d7e54f43229173bfc7d94a48c8b6e1092534af7bb14819f7",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hranipex_accessories-1.8/hranipex_accessories-1.8.zip"
   },
   {
    "id": "hranipex_wardrobe_kitchen",
@@ -1610,16 +1610,16 @@
     "pt_pt": "Ferragens de união Hettich (fitting data 3.0)",
     "ru": "Соединительная фурнитура Hettich (fitting data 3.0)"
    },
-   "version": "1.5",
+   "version": "1.6",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Hettich – fitting data 3.0 = oficiálny podklad (stránka Súhlasy); FRONTA 658, D-HETTICH-FD",
    "vendor_url": "https://www.hettich.com",
    "min_sb_craft": "1.71",
-   "size": 29446790,
-   "sha256": "0b0900900bb579842b6733fb6f8d54ac781083e61bd7b8952a90541fb9d9bade",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_connecting_technology-1.5/hettich_fd_connecting_technology-1.5.zip"
+   "size": 29446786,
+   "sha256": "16c8d0201f599337b5d7d81bb300638df04dc2e78a92538e086f1650a6344fc2",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_connecting_technology-1.6/hettich_fd_connecting_technology-1.6.zip"
   },
   {
    "id": "hettich_fd_desktop_table_frames",
@@ -1900,16 +1900,16 @@
     "pt_pt": "Dobradiças e calços de montagem Hettich (fitting data 3.0)",
     "ru": "Петли и монтажные планки Hettich (fitting data 3.0)"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Hettich – fitting data 3.0 = oficiálny podklad (používateľ 3.11.2026, stránka Súhlasy); FRONTA 618/640, D-HETTICH-FD",
    "vendor_url": "https://www.hettich.com",
    "min_sb_craft": "1.71",
-   "size": 86902653,
-   "sha256": "35edbe0f7f261f203e5cce9618b095b895b869dfc738fdfccbe431bcc1de4df5",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_zavesy-1.4/hettich_fd_zavesy-1.4.zip"
+   "size": 86902640,
+   "sha256": "4f83bbfbce20189701bfaeb3fdfc8c68d8a0c2389861d19c2405a3b7e20ac85a",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_zavesy-1.5/hettich_fd_zavesy-1.5.zip"
   },
   {
    "id": "hettich_fd_drawer_systems_arcitech",
@@ -2248,16 +2248,16 @@
     "pt_pt": "Programas de arame Démos STRONG – cap. 05, p. 05.6–05.72",
     "ru": "Démos STRONG проволочные изделия – гл. 05, стр. 05.6–05.72"
    },
-   "version": "1.5",
+   "version": "1.6",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 44687429,
-   "sha256": "8be508c919bdc2dfaa7c7e8b44bf9d09f8c472bb66044982722be444c06c5b17",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_05_drotene-1.5/demos_strong_05_drotene-1.5.zip"
+   "size": 44687430,
+   "sha256": "772b5aa78fbec6f15b5ef4bd7653c88bcb6fe93f996d05774b3d65ec05d8e15d",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_05_drotene-1.6/demos_strong_05_drotene-1.6.zip"
   },
   {
    "id": "demos_strong_06_osvetlenie",
@@ -2364,16 +2364,16 @@
     "pt_pt": "Pés e apoios Démos STRONG · Fechaduras Démos STRONG – cap. 09, p. 09.5–09.35",
     "ru": "Démos STRONG ножки и опоры · Démos STRONG замки – гл. 09, стр. 09.5–09.35"
    },
-   "version": "1.6",
+   "version": "1.7",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Démos globálny (3D modely aj katalóg); FRONTA 668, D-HARDWARE-PACKS, D-DATA-LIBRARIES",
    "vendor_url": "https://www.demos-trade.sk/",
    "min_sb_craft": "1.71",
-   "size": 29333418,
-   "sha256": "99763aff7f4fc8843fa026fbc1896935040a4082f1e32a42f8120f80cb1fe0e3",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_09_nohy_zamky-1.6/demos_strong_09_nohy_zamky-1.6.zip"
+   "size": 29333417,
+   "sha256": "f14858a1df24062f70195556eae52b8e196d2762584a2b503b4a9b1cd3b366a4",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-demos_strong_09_nohy_zamky-1.7/demos_strong_09_nohy_zamky-1.7.zip"
   },
   {
    "id": "demos_strong_12_drezy",
