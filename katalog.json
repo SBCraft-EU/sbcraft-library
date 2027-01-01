@@ -1987,16 +1987,16 @@
     "pt_pt": "Sistemas de gavetas Hettich – InnoTech Atira (fitting data 3.0)",
     "ru": "Системы ящиков Hettich – InnoTech Atira (fitting data 3.0)"
    },
-   "version": "1.4",
+   "version": "1.5",
    "languages": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "consent": true,
    "consent_note": "súhlas Hettich – fitting data 3.0 = oficiálny podklad (stránka Súhlasy); FRONTA 659, D-HETTICH-FD",
    "vendor_url": "https://www.hettich.com",
    "min_sb_craft": "1.71",
-   "size": 49882169,
-   "sha256": "907e5afa2da1b647c49f7e1a0da842d56de944b89ebf52f72cdcf7149861e9d1",
-   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_drawer_systems_innotech-1.4/hettich_fd_drawer_systems_innotech-1.4.zip"
+   "size": 49893414,
+   "sha256": "f4234a66491c5d13736514a8a57c2aad20bc8d58ddc055810379710e66f2c907",
+   "url": "https://github.com/SBCraft-EU/sbcraft-library/releases/download/hardware-hettich_fd_drawer_systems_innotech-1.5/hettich_fd_drawer_systems_innotech-1.5.zip"
   },
   {
    "id": "hettich_fd_drawer_systems_quadro",
